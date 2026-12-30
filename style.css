@@ -1,7 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@400;500&family=Sarabun:wght@400&display=swap");
 
-
-/* 1 ทั้งหน้า */
+/* ===== 1. ค่าพื้นฐานที่ใช้ร่วมกันทั้งเว็บ ===== */
 * {
   box-sizing: border-box;
 }
@@ -14,13 +13,13 @@ body {
   line-height: 1.9;
 }
 
-h2 {
+h1, h2 {
   color: #5f6f45;
   font-family: "Noto Serif Thai", serif;
   font-weight: 500;
 }
 
-/* 2 ส่วนหัว */
+/* ===== 2. ส่วนหัวและเมนู (index.html) ===== */
 .site-header {
   padding: 2rem;
   border-bottom: 1px solid #e3dacb;
@@ -46,7 +45,7 @@ h2 {
   color: #5f6f45;
 }
 
-/* 3 ทักทายลูกค้า */
+/* ===== 3. Hero ทักทายลูกค้า (index.html) ===== */
 .hero-section {
   padding: 7rem 2rem;
   background: radial-gradient(circle, #f7f3ec 14rem, #dfe5cc 14.1rem);
@@ -64,7 +63,7 @@ h2 {
   font-size: 1.7rem;
 }
 
-/* 4 เมนู */
+/* ===== 4. เมนูและสินค้า (index.html) ===== */
 .menu {
   padding: 4rem 2rem;
 }
@@ -87,13 +86,17 @@ h2 {
   margin: 0 auto;
 }
 
-/* 5 การ์ดเมนู */
+/* ===== 5. การ์ดเมนู (index.html) ===== */
 .card {
   padding: 1.5rem;
   border: 1px solid #e3dacb;
   border-radius: 4px;
   background-color: #fffdf8;
   text-align: center;
+}
+
+.card:hover {
+  border-color: #5f6f45;
 }
 
 .card.featured {
@@ -135,12 +138,7 @@ h2 {
   color: #7a4f35;
 }
 
-.card:hover {
-  border-color: #5f6f45;
-}
-
-
-/* 6 ส่วนท้าย */
+/* ===== 6. ส่วนท้าย (index.html) ===== */
 .site-footer {
   padding: 2rem;
   border-top: 1px solid #e3dacb;
@@ -151,4 +149,73 @@ h2 {
 
 .site-footer p {
   margin: 0;
+}
+
+/* ===== 7. เฉพาะหน้าเกี่ยวกับฉัน (about.html) ===== */
+.about-page {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+.about-page nav {
+  padding: 1rem 0;
+  color: #c5cdb0;
+  text-align: center;
+}
+
+.about-page nav a {
+  margin: 0 0.5rem;
+  color: #6f6557;
+  text-decoration: none;
+}
+
+.about-page nav a:hover {
+  color: #5f6f45;
+}
+
+.about-page hr {
+  margin: 1.5rem 0;
+  border: none;
+  border-top: 1px solid #e3dacb;
+}
+
+.about-page h1 {
+  margin-bottom: 2rem;
+  padding: 2.25rem 1.25rem;
+  border-radius: 8px;
+  background-color: #dfe5cc;
+  color: #7a4f35;
+  text-align: center;
+}
+
+.about-page h2 {
+  margin: 1.75rem 0 0.75rem;
+  font-size: 1.3rem;
+}
+
+.about-page blockquote {
+  margin: 0.75rem 0 0.25rem;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid #5f6f45;
+  border-radius: 0 4px 4px 0;
+  background-color: #eef0e4;
+  font-style: italic;
+}
+
+.about-page abbr {
+  padding: 0.1rem 0.5rem;
+  border: 1px solid #c5cdb0;
+  border-radius: 4px;
+  background-color: #eef0e4;
+  text-decoration: none;
+  cursor: help;
+}
+
+.about-page a {
+  color: #5f6f45;
+}
+
+.about-page a:hover {
+  color: #7a4f35;
 }
